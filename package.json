@@ -1,6 +1,6 @@
 {
   "name": "@phun-ky/angle",
-  "version": "1.0.70",
+  "version": "1.0.71",
   "description": "A JavaScript function to calculate the angle between two coordinates",
   "keywords": [
     "math",

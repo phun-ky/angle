@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.0.71](https://github.com/phun-ky/angle/compare/1.0.70...1.0.71) (2026-12-01)
+
+### Tasks
+
+* 🤖 add the missing rollup android-x64 entry to the lockfile ([b02a0aa](https://github.com/phun-ky/angle/commit/b02a0aabfb46993d6e4d17df152ea5158e03973e))
+* 🤖 bump the minor-and-patch group across 1 directory with 3 updates ([69ac588](https://github.com/phun-ky/angle/commit/69ac58818276b122c98d52678a0c092155b674d6))
+* 🤖 bump the minor-and-patch group across 1 directory with 7 updates ([e7a4baa](https://github.com/phun-ky/angle/commit/e7a4baa7c3f5b80f6171a06cee712aab8b07ecfd))
+* 🤖 bump the minor-and-patch group with 2 updates ([46bd8c8](https://github.com/phun-ky/angle/commit/46bd8c8106de800b4b9c5f4813ccf2dd7bbf2e44))
+* 🤖 bump the minor-and-patch group with 2 updates ([477367c](https://github.com/phun-ky/angle/commit/477367c140784728c9af6d591a40aac6513d3ccd))
+* 🤖 clear dependency advisories flagged by Scorecard ([2a14cc9](https://github.com/phun-ky/angle/commit/2a14cc9046d2f1f72768a9a126b559f1e259ca73))
+* 🤖 hold Dependabot updates for two weeks ([07db6df](https://github.com/phun-ky/angle/commit/07db6df6745d2c33901db2cb147f5a763c201be3))
+* 🤖 only ignore advisories present in the lockfile ([bedea91](https://github.com/phun-ky/angle/commit/bedea91355560a6a290e82f2c354683216f6ba2e))
+
+### Documentation
+
+* ✏️ README: drop the Ukraine note ([645f577](https://github.com/phun-ky/angle/commit/645f577919f34af531338c1076ff789f66799e3d))
+
+### Bug
+
+* **deps:** update cross-spawn to 7.1.2 for GHSA-ghv9-86vm-4v8m ([9ee6cb2](https://github.com/phun-ky/angle/commit/9ee6cb26e466c2f55221a6503b531a9558886214))
+
 ## [1.0.70](https://github.com/phun-ky/angle/compare/1.0.69...1.0.70) (2026-10-25)
 
 ### Tasks

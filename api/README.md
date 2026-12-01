@@ -2,7 +2,7 @@
 
 ---
 
-> Last updated 2026-10-25T11:15:38.029Z
+> Last updated 2026-12-01T10:48:22.371Z
 
 ## Functions
 
